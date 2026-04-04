@@ -17,12 +17,12 @@ mvn clean compile
 ## Run
 Start server:
 ```bash
-mvn exec:java -Dexec.mainClass=com.portfolio.sockets.simplechat.SimpleChatServer
+mvn exec:java -Dexec.mainClass=com.chatapps.simplechat.SimpleChatServer
 ```
 
 Start client:
 ```bash
-mvn exec:java -Dexec.mainClass=com.portfolio.sockets.simplechat.SimpleChatClient
+mvn exec:java -Dexec.mainClass=com.chatapps.simplechat.SimpleChatClient
 ```
 
 ## Notes
